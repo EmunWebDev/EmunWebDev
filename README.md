@@ -15,8 +15,8 @@ I enjoy experimenting with different technologies depending on project requireme
 - 🚀 Working as the main developer for our capstone project.
 - 📱 Exploring mobile application development with React Native.
 - 🤖 Experimenting with machine learning, model training, and Roboflow integration.
-- ⚙️ Previously developed an ERP system using C#.
-- ☁️ Exploring server deployment, AWS, Laravel Forge, and system optimization.
+- ⚙️ Previously developed an ERP system using C# and SQL Server.
+- ☁️ Exploring server deployment, AWS EC2 instances, self-managed servers, and system optimization.
 - 📚 Constantly learning new technologies, architectures, and development practices.
 
 ## Tech Stack & Tools
@@ -35,16 +35,18 @@ I enjoy experimenting with different technologies depending on project requireme
 
 ### Database & Tools
 - MySQL
+- Microsoft SQL Server
+- AWS (EC2 & Server Administration)
 - Git & GitHub
 - Roboflow
 
 ## Currently Learning
 - Laravel and Blade for web application development.
 - Bootstrap for responsive user interfaces.
-- MySQL database design and management.
+- MySQL and SQL Server database design and management.
 - Machine learning workflows and model integration.
 - Software architecture and system optimization.
-- AWS infrastructure and Laravel Forge for deployment.
+- AWS EC2 instances and managing my own server environments for deployment.
 
 ## Areas of Interest
 - Full-Stack & Backend Development
@@ -52,7 +54,7 @@ I enjoy experimenting with different technologies depending on project requireme
 - Machine Learning Integration
 - Enterprise Resource Planning (ERP) Systems
 - Software Architecture
-- Cloud Infrastructure & Deployment
+- Cloud Infrastructure & Server Administration
 
 ## GitHub
 I use GitHub to document my learning journey, explore new technologies, and build projects that help me grow as a developer.
